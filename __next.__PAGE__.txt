@@ -1,0 +1,11 @@
+1:"$Sreact.fragment"
+2:I[56454,["/_next/static/chunks/a624b468970d3cc4.js","/_next/static/chunks/5b0ee042accd464a.js","/_next/static/chunks/0e1572b9b09241ad.js"],"Header"]
+3:I[83532,["/_next/static/chunks/a624b468970d3cc4.js","/_next/static/chunks/5b0ee042accd464a.js","/_next/static/chunks/0e1572b9b09241ad.js"],"Hero"]
+4:I[74063,["/_next/static/chunks/a624b468970d3cc4.js","/_next/static/chunks/5b0ee042accd464a.js","/_next/static/chunks/0e1572b9b09241ad.js"],"Features"]
+5:I[85344,["/_next/static/chunks/a624b468970d3cc4.js","/_next/static/chunks/5b0ee042accd464a.js","/_next/static/chunks/0e1572b9b09241ad.js"],"HowItWorks"]
+6:I[44408,["/_next/static/chunks/a624b468970d3cc4.js","/_next/static/chunks/5b0ee042accd464a.js","/_next/static/chunks/0e1572b9b09241ad.js"],"Screenshots"]
+7:I[1244,["/_next/static/chunks/a624b468970d3cc4.js","/_next/static/chunks/5b0ee042accd464a.js","/_next/static/chunks/0e1572b9b09241ad.js"],"Footer"]
+8:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/af7027598a07baa5.js"],"OutletBoundary"]
+9:"$Sreact.suspense"
+0:{"buildId":"_jhVuoX0cdsvrpDqVTf6A","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-background","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/5b0ee042accd464a.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0e1572b9b09241ad.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"loading":null,"isPartial":false}
+a:null
